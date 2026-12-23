@@ -23,7 +23,7 @@ botocore==1.23.42
     #   boto3
     #   chalice
     #   s3transfer
-certifi==2021.10.8
+certifi==2026.10.18
     # via requests
 chalice==1.26.5
     # via pytest-chalice
