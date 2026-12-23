@@ -182,7 +182,7 @@ wcwidth==0.2.5
     #   blessed
     #   prompt-toolkit
     #   pytest
-wheel==0.37.1
+wheel==0.38.1
     # via chalice
 wrapt==1.13.3
     # via vcrpy
