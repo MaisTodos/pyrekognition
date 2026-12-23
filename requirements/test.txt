@@ -50,7 +50,7 @@ flake8==3.8.3
     #   pytest-flake8
 freezegun==1.1.0
     # via -r test.in
-idna==3.3
+idna==3.15
     # via
     #   requests
     #   yarl
