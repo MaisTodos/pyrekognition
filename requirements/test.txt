@@ -114,7 +114,7 @@ pygments==2.11.2
     # via ipython
 pyparsing==3.0.7
     # via packaging
-pytest==5.4.3
+pytest==9.0.3
     # via
     #   -r test.in
     #   pytest-chalice
