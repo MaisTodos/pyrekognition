@@ -175,7 +175,7 @@ urllib3==1.26.8
     # via
     #   botocore
     #   requests
-vcrpy==4.1.1
+vcrpy==8.2.1
     # via pytest-vcr
 wcwidth==0.2.5
     # via
